@@ -43,3 +43,10 @@ a = "I love you %d" % number # %d 는 정수
 a = "I love you %s" % string # %s 는 문자열
 print(a)
 
+a = "I love you {0}".format(3000)
+print(a)
+
+number = 3000
+a = "I love you {0}".format(number) 
+print(a)
+
