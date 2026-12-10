@@ -61,3 +61,31 @@ print(f'제 이름은 {d["name"]} 입니다. 나이는 {d["age"]} 입니다.')
 
 pi = 3.141592
 print(f'{pi:0.2f}')
+
+a = "Tony Stark"
+print(a.count("a"))
+
+a = "I love you in every universe"
+print(a.find("l"))
+print(a.find("x")) # ex
+print(a.index("v"))
+print(a.index("r"))
+# find와 index 의 차이는 a 에 없는 문자를 넣어서 출력할 경우
+# find : - 1 출력, index : 오류 출력
+
+a = ",".join('Tony')
+print(a)
+b = ",".join(['S', 't', 'a', 'r', 'k'])
+print(b)
+
+a = "Tony Stark"
+print(a.upper()) # 소문자를 대문자로 바꾸기
+print(a.lower()) # 대문자를 소문자로 바꾸기
+
+a = "I am inevitable"
+print(a.replace("inevitable", "Iron Man"))
+
+a = "I am always angry"
+print(a.split())
+b = "H:u:l:k"
+print(b.split(':'))
