@@ -27,3 +27,40 @@ a.append("Hulk")
 print(a)
 a.append(["Black Widow", "Hawkeye"]) # 리스트에 리스트를 추가하기
 print(a)
+
+a = [1, 5, 3, 2, 4]
+b =['a', 'd', 'c', 'b']
+a.sort() # 리스트 요소를 순서대로 정렬
+b.sort() # 숫자, 알파벳도 정렬 가능
+print(a)
+print(b)
+
+a = [1, 5, 3, 2, 4]
+a.reverse()
+print(a)
+
+a = [1, 5, 3, 2, 4]
+print(a.index(3))
+
+a = [1, 2, 3, 4, 5]
+a.insert(0,7) # 숫자를 0부터 센다. 0번째 자리
+a.insert(3, 8) 
+print(a)
+
+a = [1, 2, 3, 4, 5]
+a.remove(3)
+print(a)
+
+a = [1, 2, 3, 4, 5]
+a.pop(3) #3 번째 자리
+print(a)
+
+a = [1, 2, 3, 4, 5, 2, 3, 2]
+print(a.count(2))
+
+a = [1, 2, 3, 4, 5]
+a.extend([6, 7]) # 리스트 a 를 확장하기 위한 코드
+print(a)
+b = [8, 9]
+a.extend(b) # 확장된 a 리스트에 b 리스트를 추가로 확장
+print(a)
