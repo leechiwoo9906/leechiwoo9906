@@ -8,8 +8,14 @@ del t1[2] # 삭제
 
 t1 = (1, 2, 3, 'a', 'b', 'c')
 t1[1] = 4 # 변경
-print(t1)
+print(t1) 
 # 튜플은 삭제나 변경이 불가능, 오류 발생
+
+# Traceback (most recent call last):
+#  File "d:\ChiwooLee\leechiwoo9906\Jump to Python\자료형\튜플.py", line 7, in <module>
+#    del t1[2] / t1[1] = 4
+#        ~~^^^   ~~^^^
+# TypeError: 'tuple' object doesn't support item deletion
 
 t1 = (1, 2, 3, 'a', 'b', 'c')
 print(t1[4]) # 인덱싱
